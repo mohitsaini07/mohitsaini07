@@ -37,9 +37,13 @@ I enjoy building products that users actually love, not just applications that w
 
 ## ⚡ Tech Stack
 
+### Languages
+
+• TypeScript • JavaScript • Python 
+
 ### Frontend
 
-React • Next.js • TypeScript • JavaScript • Tailwind CSS • Redux • Svelte
+React • Next.js • Tailwind CSS • Redux • Svelte
 
 ### Backend
 
