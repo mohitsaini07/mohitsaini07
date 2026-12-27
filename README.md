@@ -21,8 +21,8 @@
 | Project | What it does | Built with | Links |
 |---|---|---|---|
 | 💰 **PriceDrop** | Tracks product prices and emails you when they fall | Next.js, Firecrawl, Supabase, Cron | [Live](PRICEDROP_LIVE_URL) · [Code](PRICEDROP_REPO_URL) |
-| 🔹 **CairVok** | CAIRVOK_DESCRIPTION | CAIRVOK_STACK | [Live](CAIRVOK_LIVE_URL) · [Code](CAIRVOK_REPO_URL) |
-| 🔹 **Kyzora** | KYZORA_DESCRIPTION | KYZORA_STACK | [Live](KYZORA_LIVE_URL) · [Code](KYZORA_REPO_URL) |
+| 🔹 **CairVok** | A Chrome extension that helps to connect LeetCode with GitHub. | WXT, TypeScript, React, React DOM, Chrome Extensions API (Manifest V3), @wxt-dev/storage, GitHub REST API, npm. | [Live](https://cairvok.vercel.app) · [Code](https://github.com/mohitsaini07/cairvok) |
+| 🔹 **Kyzora** | Kyzora turns reels, shorts, and saved learning videos into structured notes, searchable knowledge, and smart reminders — helping you actually learn from the content you save. | React Native, Expo Go | [Live](KYZORA_LIVE_URL) · [Code](KYZORA_REPO_URL) |
 
 ## ⚡ Tech Stack
 
