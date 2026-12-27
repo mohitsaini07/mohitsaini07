@@ -1,129 +1,47 @@
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1200&color=ffffff&center=true&vCenter=true&width=900&lines=Building+Beautiful+Interfaces...;Engineering+High-Performance+Web+Apps...;Learning+LLMs+%26+AI+Products...;Turning+Ideas+into+Products...;Welcome+to+Mohit's+Workspace." />
-
-<p align="center">
-  <a href="https://holopin.io/@mohitsaini07">
-    <img src="https://holopin.me/mohitsaini07"/>
-  </a>
-</p>
-
 <h1 align="center">Hi 👋 I'm Mohit Saini</h1>
 
-<h3 align="center">
-Full-Stack Developer • React & Next.js Specialist • Building toward AI Product Engineering
-</h3>
-
 <p align="center">
-
-Building performant web experiences today.<br/>
-Designing AI-powered products for tomorrow.
-
+  <b>Full-Stack Developer · React &amp; Next.js · Building AI-powered products</b><br/>
+  I build fast, polished web apps that solve real problems.
 </p>
 
-## 🚀 About Me
+<p align="center">
+  <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="YOUR_RESUME_URL"><img src="https://img.shields.io/badge/Resume-2EA44F?style=for-the-badge" alt="Resume"/></a>
+</p>
 
-I'm a **Full-Stack Developer** passionate about crafting fast, scalable, and delightful web experiences.
+<p align="center">🟢 <b>Open to Full-Stack and AI Product Engineering roles</b></p>
 
-My current focus is evolving beyond full-stack development into **AI Product Engineering**—combining great user experience with LLMs, AI workflows, and intelligent product design.
-
-I enjoy building products that users actually love, not just applications that work.
-
-### Currently
-
-- ⚛️ Building modern React & Next.js applications
-- 🚀 Exploring AI Agents & LLM-powered products
-- 🎯 Learning Product Thinking & System Design
-- 🎨 Designing polished UI with performance in mind
-- 🌱 Shipping projects and improving every week
-
-## ⚡ Tech Stack
-
-### Languages
-
-• TypeScript • JavaScript • Python 
-
-### Frontend
-
-React • Next.js • Tailwind CSS • Redux • Svelte
-
-### Backend
-
-Node.js • Express • REST APIs • Supabase
-
-### AI
-
-OpenAI APIs • Prompt Engineering • AI SDK • RAG • AI Agents (Learning)
-
-### Database
-
-MongoDB • PostgreSQL • Supabase
-
-### Tools
-
-Git • GitHub • Vercel • Figma • Docker • Postman
-
-## 💡 Engineering Focus
-
-✔ Frontend Architecture
-
-✔ Responsive UI Engineering
-
-✔ Performance Optimization
-
-✔ Design Systems
-
-✔ Accessibility
-
-✔ AI-first Product Development
-
-✔ Product Thinking
-
-✔ Developer Experience
+---
 
 ## 🚀 Featured Projects
 
-### 📚 StudyLab AI
+| Project | What it does | Built with | Links |
+|---|---|---|---|
+| 💰 **PriceDrop** | Tracks product prices and emails you when they fall | Next.js, Firecrawl, Supabase, Cron | [Live](PRICEDROP_LIVE_URL) · [Code](PRICEDROP_REPO_URL) |
+| 🔹 **CairVok** | CAIRVOK_DESCRIPTION | CAIRVOK_STACK | [Live](CAIRVOK_LIVE_URL) · [Code](CAIRVOK_REPO_URL) |
+| 🔹 **Kyzora** | KYZORA_DESCRIPTION | KYZORA_STACK | [Live](KYZORA_LIVE_URL) · [Code](KYZORA_REPO_URL) |
 
-An AI-powered study assistant that transforms PDFs and images into summaries, flashcards, quizzes, and notes.
+## ⚡ Tech Stack
 
-> Next.js • AI • OCR • Supabase
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,svelte,tailwind,redux,nodejs,express&perline=10" alt="TypeScript, JavaScript, Python, React, Next.js, Svelte, Tailwind CSS, Redux, Node.js, Express"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=supabase,postgres,mongodb,git,github,vercel,docker,figma,postman&perline=10" alt="Supabase, PostgreSQL, MongoDB, Git, GitHub, Vercel, Docker, Figma, Postman"/>
+</p>
 
----
+**AI:** OpenAI APIs · AI SDK · Prompt Engineering · RAG
 
-### 📈 Website Ranker
+**Strengths:** Frontend architecture · Performance · Accessibility · Design systems
 
-Analyze any website using Core Web Vitals and receive actionable performance insights.
+🌱 **Now learning:** AI agents, multi-agent workflows, MCP and system design
 
-> Svelte • Performance Engineering
+## 🏆 Hacktoberfest Badges
 
----
-
-### 💰 PriceDrop
-
-Track product prices automatically and receive email alerts when prices fall.
-
-> Next.js • Firecrawl • Supabase • Cron Jobs
-
-## 🌱 Currently Learning
-
-- AI Product Engineering
-- Multi-Agent Workflows
-- Retrieval-Augmented Generation (RAG)
-- AI SDKs & MCP
-- Product Strategy
-- Advanced Frontend Architecture
-  
-## 💭 Philosophy
-
-> Great products are built at the intersection of engineering, design, and user understanding.
-
-I believe software isn't just about writing code—it's about solving meaningful problems with thoughtful user experiences.
-
-## 🎯 2026 Goals
-
-- Build production-grade AI products
-- Contribute to open source
-- Join a world-class product company
-- Become an AI Product Engineer
-- Help millions of users through software
-
-⭐ Building beautiful interfaces today. Building intelligent products tomorrow.
+<p align="center">
+  <a href="https://holopin.io/@mohitsaini07">
+    <img src="https://holopin.me/mohitsaini07" alt="Mohit Saini's Holopin badge board" width="100%"/>
+  </a>
+</p>
