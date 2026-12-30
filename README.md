@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="YOUR_RESUME_URL"><img src="https://img.shields.io/badge/Resume-2EA44F?style=for-the-badge" alt="Resume"/></a>
+  <a href="https://heyitsmohit.in"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/mohit-saini-140341253/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:mohitsaini.codes@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href=""><img src="https://img.shields.io/badge/Resume-2EA44F?style=for-the-badge" alt="Resume"/></a>
 </p>
 
 <p align="center">🟢 <b>Open to Full-Stack and AI Product Engineering roles</b></p>
